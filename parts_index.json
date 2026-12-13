@@ -6,1344 +6,1344 @@
    "name": "doublet_oat",
    "zip": "parts/arm_l/doublet_oat.zip",
    "bytes": 46048,
-   "md5": "e09ce904b9b488f2c20d4687595033dd"
+   "md5": "8406d079f5195baecd152fb8d36e7a0b"
   },
   {
    "slot": "arm_l",
    "name": "dress_red",
    "zip": "parts/arm_l/dress_red.zip",
    "bytes": 38133,
-   "md5": "b465bf995dbdf17df615f6ef7542ea04"
+   "md5": "3be1046ec563a628e839449298998986"
   },
   {
    "slot": "arm_l",
    "name": "jacket_brown",
    "zip": "parts/arm_l/jacket_brown.zip",
    "bytes": 43122,
-   "md5": "c4c53921a4714ae913ae83ac5e3b1e12"
+   "md5": "21b618f8afe833aa3023acfdca6d427f"
   },
   {
    "slot": "arm_l",
    "name": "jerkin_green",
    "zip": "parts/arm_l/jerkin_green.zip",
    "bytes": 40247,
-   "md5": "25e148091efc386e49d523eebe894900"
+   "md5": "6f176137b552ca0ea2d01fef9a500962"
   },
   {
    "slot": "arm_l",
    "name": "leather_brown",
    "zip": "parts/arm_l/leather_brown.zip",
    "bytes": 41123,
-   "md5": "ff07d8729d304ee430ec43be19dd9599"
+   "md5": "f600c8a48851f9f32ffd7938cbf36439"
   },
   {
    "slot": "arm_l",
    "name": "leather_dark",
    "zip": "parts/arm_l/leather_dark.zip",
    "bytes": 40301,
-   "md5": "0c60b31a7c1878dd150c6988d9f1cfce"
+   "md5": "8a6993cad7a98518b4cbadc406c52c20"
   },
   {
    "slot": "arm_l",
    "name": "plate_gauntlets_bronze",
    "zip": "parts/arm_l/plate_gauntlets_bronze.zip",
    "bytes": 42596,
-   "md5": "0901f10ac0b2139d7a39d57c17b77517"
+   "md5": "f9d945d373b486b6b7be0218c0c6c197"
   },
   {
    "slot": "arm_l",
    "name": "plate_gauntlets_iron",
    "zip": "parts/arm_l/plate_gauntlets_iron.zip",
    "bytes": 41997,
-   "md5": "c1e12f20f9aad0c3f0c9b5cfbb29a14d"
+   "md5": "0c1a301a5f59c22a5e592bfb3fc4e2e5"
   },
   {
    "slot": "arm_l",
    "name": "plate_pauldrons_bronze",
    "zip": "parts/arm_l/plate_pauldrons_bronze.zip",
    "bytes": 39876,
-   "md5": "bf322986395f4d4bab311f08e12b3590"
+   "md5": "efe9a6cd224aafbb442a771466950c37"
   },
   {
    "slot": "arm_l",
    "name": "plate_pauldrons_iron",
    "zip": "parts/arm_l/plate_pauldrons_iron.zip",
    "bytes": 39203,
-   "md5": "d81e6b54805d2b234cea361b94b6c4ea"
+   "md5": "4bd0a88c3baa8e1a757efc9840206284"
   },
   {
    "slot": "arm_l",
    "name": "robe_mage_blue",
    "zip": "parts/arm_l/robe_mage_blue.zip",
    "bytes": 42083,
-   "md5": "ab59d4ffb98304f489840796d60afa4e"
+   "md5": "6d70f448329a31de5dae7c72f337db16"
   },
   {
    "slot": "arm_l",
    "name": "robe_mage_purple",
    "zip": "parts/arm_l/robe_mage_purple.zip",
    "bytes": 42315,
-   "md5": "97e780a8a1f3b03f0bec58d2cdd0e940"
+   "md5": "5ca914c6982279849423b70d19596fa1"
   },
   {
    "slot": "arm_l",
    "name": "robe_priest_cream",
    "zip": "parts/arm_l/robe_priest_cream.zip",
    "bytes": 43675,
-   "md5": "7eb28d924fa717da34a019fd5614f36c"
+   "md5": "f566c1f99ba919f9e5ce5289127e4dca"
   },
   {
    "slot": "arm_l",
    "name": "robe_priest_white",
    "zip": "parts/arm_l/robe_priest_white.zip",
    "bytes": 43598,
-   "md5": "47d2e139085459d2f5124f53eb550679"
+   "md5": "e77583065ff45dc3ce6d702f581ea0d2"
   },
   {
    "slot": "arm_l",
    "name": "shirt_green",
    "zip": "parts/arm_l/shirt_green.zip",
    "bytes": 42953,
-   "md5": "628f72dc3261146910c8ec827be418e7"
+   "md5": "ce1fdac5dba3fb2ce919cd8e44ff2469"
   },
   {
    "slot": "arm_l",
    "name": "shirt_oat",
    "zip": "parts/arm_l/shirt_oat.zip",
    "bytes": 42077,
-   "md5": "9033020206908a3904d3fd9101ee942a"
+   "md5": "1b543741f7fe5aa7df15686afc033955"
   },
   {
    "slot": "arm_l",
    "name": "shirt_red",
    "zip": "parts/arm_l/shirt_red.zip",
    "bytes": 42530,
-   "md5": "d7b8d05d88f2a0ef22d1d18e26f1e8a7"
+   "md5": "e4380e0c4dab19355e3eb38798aac0a8"
   },
   {
    "slot": "arm_l",
    "name": "tunic_green",
    "zip": "parts/arm_l/tunic_green.zip",
    "bytes": 38860,
-   "md5": "66ed358ca993d0663068acec322f5432"
+   "md5": "7d9e2a93e1c875c1e059a6b51bd5b453"
   },
   {
    "slot": "arm_l",
    "name": "tunic_oat",
    "zip": "parts/arm_l/tunic_oat.zip",
    "bytes": 38170,
-   "md5": "a465efa7f974ce584b01bcc1bb4c9924"
+   "md5": "21aff82f812ba289c7320f900524a0e2"
   },
   {
    "slot": "arm_l",
    "name": "tunic_red",
    "zip": "parts/arm_l/tunic_red.zip",
    "bytes": 38299,
-   "md5": "fee9d70381a15de5d1954682915e1ae9"
+   "md5": "a5f71bd4cb713f911ba79a8c7dc65cf3"
   },
   {
    "slot": "arm_r",
    "name": "doublet_oat",
    "zip": "parts/arm_r/doublet_oat.zip",
    "bytes": 46010,
-   "md5": "ed7590d5b256e240f326c45973d6fcd3"
+   "md5": "333387d096d016d989cdff1284027a6f"
   },
   {
    "slot": "arm_r",
    "name": "dress_red",
    "zip": "parts/arm_r/dress_red.zip",
    "bytes": 38484,
-   "md5": "bec29f3fb7fca78a085983b85ddae597"
+   "md5": "a5c29add94b973bdd5346465f0f4694b"
   },
   {
    "slot": "arm_r",
    "name": "jacket_brown",
    "zip": "parts/arm_r/jacket_brown.zip",
    "bytes": 43426,
-   "md5": "c434fba91dd1ac4cce78bee08606afa8"
+   "md5": "580689aed1c983da4d00c9e10d2ea73d"
   },
   {
    "slot": "arm_r",
    "name": "jerkin_green",
    "zip": "parts/arm_r/jerkin_green.zip",
    "bytes": 40517,
-   "md5": "d3ff1f7c606ac3481e0eef5ac2c7e3a7"
+   "md5": "bddb2846413858ea498b25ac394e0a86"
   },
   {
    "slot": "arm_r",
    "name": "leather_brown",
    "zip": "parts/arm_r/leather_brown.zip",
    "bytes": 41058,
-   "md5": "35ff3aa6732a77fe56aee28cc32ae5d6"
+   "md5": "d1f14173054d73f6121d4a194b5ad048"
   },
   {
    "slot": "arm_r",
    "name": "leather_dark",
    "zip": "parts/arm_r/leather_dark.zip",
    "bytes": 40279,
-   "md5": "2859c810c2d778a151c83891f9aa004b"
+   "md5": "928e5177076ab72606bf0849d2f2e0f0"
   },
   {
    "slot": "arm_r",
    "name": "plate_gauntlets_bronze",
    "zip": "parts/arm_r/plate_gauntlets_bronze.zip",
    "bytes": 42613,
-   "md5": "5946359989fc5c3c368f5a77b2e242c2"
+   "md5": "1657613f2ad1f5e214a33ef3e38540bd"
   },
   {
    "slot": "arm_r",
    "name": "plate_gauntlets_iron",
    "zip": "parts/arm_r/plate_gauntlets_iron.zip",
    "bytes": 41977,
-   "md5": "522cc2072a59d4928738efcb5e1772e5"
+   "md5": "12876ac15f2e7b23160d9ec0f657df4e"
   },
   {
    "slot": "arm_r",
    "name": "plate_pauldrons_bronze",
    "zip": "parts/arm_r/plate_pauldrons_bronze.zip",
    "bytes": 40041,
-   "md5": "ae1fcbc5932903c95d0f3320b9d20558"
+   "md5": "592636a4c587d1a98256d093b219633a"
   },
   {
    "slot": "arm_r",
    "name": "plate_pauldrons_iron",
    "zip": "parts/arm_r/plate_pauldrons_iron.zip",
    "bytes": 39285,
-   "md5": "c8d8f5254ab3744ecc834ca83c956233"
+   "md5": "2b8c67dbe26daeff7bd75b2dc168dc00"
   },
   {
    "slot": "arm_r",
    "name": "robe_mage_blue",
    "zip": "parts/arm_r/robe_mage_blue.zip",
    "bytes": 42428,
-   "md5": "6ea4a97e937c2985c235daf526a80c27"
+   "md5": "551a613f70390c567fd1540b2c3c68dd"
   },
   {
    "slot": "arm_r",
    "name": "robe_mage_purple",
    "zip": "parts/arm_r/robe_mage_purple.zip",
    "bytes": 42699,
-   "md5": "3556cd9b89a58e97327e3db61c42883b"
+   "md5": "54710fea9af49920e8e0e078db4f833b"
   },
   {
    "slot": "arm_r",
    "name": "robe_priest_cream",
    "zip": "parts/arm_r/robe_priest_cream.zip",
    "bytes": 44076,
-   "md5": "ebffe212508cfaedacfa105d7b76cac3"
+   "md5": "a28da1093ada0003bbe84ba7e325c924"
   },
   {
    "slot": "arm_r",
    "name": "robe_priest_white",
    "zip": "parts/arm_r/robe_priest_white.zip",
    "bytes": 44102,
-   "md5": "7656cc1e3cba6bd2863b1453f0ef64f6"
+   "md5": "32db2e9d80e4c9f6328b4b2f361f802d"
   },
   {
    "slot": "arm_r",
    "name": "shirt_green",
    "zip": "parts/arm_r/shirt_green.zip",
    "bytes": 43250,
-   "md5": "9a43d29ac961b516dd7d9ec5af011435"
+   "md5": "49e4e0b0ad2f454faa06541987f89a66"
   },
   {
    "slot": "arm_r",
    "name": "shirt_oat",
    "zip": "parts/arm_r/shirt_oat.zip",
    "bytes": 42395,
-   "md5": "4f5b114535a7e359c0da80323f07af31"
+   "md5": "7a74d7b8cece5a07a48f67d8189f7e1d"
   },
   {
    "slot": "arm_r",
    "name": "shirt_red",
    "zip": "parts/arm_r/shirt_red.zip",
    "bytes": 42938,
-   "md5": "49ca2b591d46a08276b3d17bbfbfbace"
+   "md5": "4d9c0bd7dce5220921150ad8d80a3723"
   },
   {
    "slot": "arm_r",
    "name": "tunic_green",
    "zip": "parts/arm_r/tunic_green.zip",
    "bytes": 39023,
-   "md5": "d5cbfb4887f656c45f9e51046e51ef25"
+   "md5": "ee55154c5cc4a9349a46c1934a5f20bf"
   },
   {
    "slot": "arm_r",
    "name": "tunic_oat",
    "zip": "parts/arm_r/tunic_oat.zip",
    "bytes": 38461,
-   "md5": "65eace238528f3d876e656030816fec7"
+   "md5": "b5bbca72fe536ce61077bc43fe80d490"
   },
   {
    "slot": "arm_r",
    "name": "tunic_red",
    "zip": "parts/arm_r/tunic_red.zip",
    "bytes": 38659,
-   "md5": "f05b2dd75b20a4effab3a779de77e7d2"
+   "md5": "02b6a130ad8128f7abf6d3cc96889a81"
   },
   {
    "slot": "back",
    "name": "backpack",
    "zip": "parts/back/backpack.zip",
    "bytes": 42106,
-   "md5": "5c8b96afc6e60a6911b3b4d5b4e7cfc4"
+   "md5": "a33b2061db0813e8ca9ef8ad4e69fb24"
   },
   {
    "slot": "back",
    "name": "cape",
    "zip": "parts/back/cape.zip",
    "bytes": 44315,
-   "md5": "93b78597334a1fc9210a137f39ccf4f1"
+   "md5": "42f68ea631396203ae4648a0f72924e0"
   },
   {
    "slot": "back",
    "name": "quiver",
    "zip": "parts/back/quiver.zip",
    "bytes": 49863,
-   "md5": "23fb72b758cb20af87411cbbbf2b5f99"
+   "md5": "71247bc60774004a2c8da373733b3db1"
   },
   {
    "slot": "face",
    "name": "jacob_happy",
    "zip": "parts/face/jacob_happy.zip",
    "bytes": 864,
-   "md5": "80fc944f110279434621f9759a10f1e5"
+   "md5": "d4aa31201647ab4fb7c2480a7532905c"
   },
   {
    "slot": "face",
    "name": "jacob_sad",
    "zip": "parts/face/jacob_sad.zip",
    "bytes": 859,
-   "md5": "1c911b1b65db8a266817753ea0df1cf6"
+   "md5": "79db368e87a80f863d651d948d9ab5c9"
   },
   {
    "slot": "face",
    "name": "jacob_surprised",
    "zip": "parts/face/jacob_surprised.zip",
    "bytes": 910,
-   "md5": "b9794fb26074e59b7f59317ecdb79d94"
+   "md5": "be746805e97df4bc07b07d05cb376529"
   },
   {
    "slot": "feet",
    "name": "boots_black",
    "zip": "parts/feet/boots_black.zip",
    "bytes": 46866,
-   "md5": "b60f3061ab6b64dbc58a7c9d3a126e30"
+   "md5": "27ef4107fbfcad6457c31357303fa559"
   },
   {
    "slot": "feet",
    "name": "boots_brown",
    "zip": "parts/feet/boots_brown.zip",
    "bytes": 47001,
-   "md5": "3517c1d25e286ff36b256e36859d0d4b"
+   "md5": "3f3086afba33797a763b307363f16ace"
   },
   {
    "slot": "feet",
    "name": "boots_steel",
    "zip": "parts/feet/boots_steel.zip",
    "bytes": 46636,
-   "md5": "aa18a4c6b00159b3959dbe43adc9e24c"
+   "md5": "1ca0a07a4b6875671c1ed979f703834f"
   },
   {
    "slot": "feet",
    "name": "plate_greaves_bronze",
    "zip": "parts/feet/plate_greaves_bronze.zip",
    "bytes": 43265,
-   "md5": "da1a3805e17993d9a9353acdd75d8522"
+   "md5": "56307a40e38da373044d434d3670dd9e"
   },
   {
    "slot": "feet",
    "name": "plate_greaves_iron",
    "zip": "parts/feet/plate_greaves_iron.zip",
    "bytes": 42700,
-   "md5": "da4aed80df3ec2298f1c7addac737ba3"
+   "md5": "590f288264c5c0617620ab6cbfcd0101"
   },
   {
    "slot": "feet",
    "name": "plate_sabatons_bronze",
    "zip": "parts/feet/plate_sabatons_bronze.zip",
    "bytes": 43031,
-   "md5": "fb4694ce970020ac76db526b83a42baa"
+   "md5": "54d50dff5c84bb462e2fb49037b83359"
   },
   {
    "slot": "feet",
    "name": "plate_sabatons_iron",
    "zip": "parts/feet/plate_sabatons_iron.zip",
    "bytes": 42467,
-   "md5": "5a776c38a0de894f2e58e38414dca6df"
+   "md5": "3a1e3e6d0879502d7a1df66ac532e8a2"
   },
   {
    "slot": "feet",
    "name": "robe_mage_blue",
    "zip": "parts/feet/robe_mage_blue.zip",
    "bytes": 46162,
-   "md5": "f6374db4e7bac0fe917181a5803f4c7f"
+   "md5": "0c1d46a033a3ec110db0e862b3973c49"
   },
   {
    "slot": "feet",
    "name": "robe_mage_purple",
    "zip": "parts/feet/robe_mage_purple.zip",
    "bytes": 46826,
-   "md5": "02d37aa01fa6cb9f50910e82acb1b40f"
+   "md5": "2c9532222e26891e84d424316069af1f"
   },
   {
    "slot": "feet",
    "name": "robe_priest_cream",
    "zip": "parts/feet/robe_priest_cream.zip",
    "bytes": 49195,
-   "md5": "7b06664ea844a779b53e4cc6c1529b22"
+   "md5": "e2decaefd9631512f0f4e4ddd77044ff"
   },
   {
    "slot": "feet",
    "name": "robe_priest_white",
    "zip": "parts/feet/robe_priest_white.zip",
    "bytes": 49471,
-   "md5": "5c261665410a8e21098fae618ba5c23c"
+   "md5": "6fda71e96b13131baaf7fab883706e26"
   },
   {
    "slot": "feet",
    "name": "sabatons_steel",
    "zip": "parts/feet/sabatons_steel.zip",
    "bytes": 49710,
-   "md5": "650d1ab9a595d75fd869fd02e0426879"
+   "md5": "27528fdd5c177ae407cedc208e4d222a"
   },
   {
    "slot": "feet",
    "name": "sandals_brown",
    "zip": "parts/feet/sandals_brown.zip",
    "bytes": 45675,
-   "md5": "533a12a2006ef07a4c50d029759a7563"
+   "md5": "c2b8900772f6456ac4b41b699bb60107"
   },
   {
    "slot": "feet",
    "name": "shoes_black",
    "zip": "parts/feet/shoes_black.zip",
    "bytes": 39833,
-   "md5": "eab1207410a56fda89fcf84d189f8dda"
+   "md5": "2facb491f842455c9e4d5b4cfafbb887"
   },
   {
    "slot": "feet",
    "name": "shoes_brown",
    "zip": "parts/feet/shoes_brown.zip",
    "bytes": 40187,
-   "md5": "8833ab660e5b629a35adecd13e6bbd21"
+   "md5": "9944e3f673a47b45ee544dd49d9bda3d"
   },
   {
    "slot": "feet",
    "name": "shoes_steel",
    "zip": "parts/feet/shoes_steel.zip",
    "bytes": 39656,
-   "md5": "9d9d60cd082ed5e96df4cd5bda2f43d1"
+   "md5": "cc1c196bc1b57690aa96bd737bf2d5f5"
   },
   {
    "slot": "feet",
    "name": "trousers_brown",
    "zip": "parts/feet/trousers_brown.zip",
    "bytes": 38075,
-   "md5": "ce8b4e51a5df2692a10bf231b4100a7e"
+   "md5": "f7f92722a34b53fc6a0a5004acaad5ed"
   },
   {
    "slot": "feet",
    "name": "trousers_grey",
    "zip": "parts/feet/trousers_grey.zip",
    "bytes": 37892,
-   "md5": "301a825a6394b4e6d9194851f8995b64"
+   "md5": "d1e6b49680d8ada46fc254ea56cdedff"
   },
   {
    "slot": "feet",
    "name": "trousers_navy",
    "zip": "parts/feet/trousers_navy.zip",
    "bytes": 37612,
-   "md5": "0cbe9acc48b5893e0bfb52100c536c8b"
+   "md5": "dfaa86aec68a9989a298a64ff701ae80"
   },
   {
    "slot": "hair",
    "name": "bob_black",
    "zip": "parts/hair/bob_black.zip",
    "bytes": 67866,
-   "md5": "71075b788cb2b6bed54b3a9ac11b1c3f"
+   "md5": "0f15cae65496eaef961e3e7d694cd1e9"
   },
   {
    "slot": "hair",
    "name": "bob_blonde",
    "zip": "parts/hair/bob_blonde.zip",
    "bytes": 69480,
-   "md5": "f8b3c568b97295406914746403308230"
+   "md5": "647cd16ba80da953081ae0019cff589e"
   },
   {
    "slot": "hair",
    "name": "bob_brown",
    "zip": "parts/hair/bob_brown.zip",
    "bytes": 69863,
-   "md5": "55e2b0e6348c8df208ff8c93ded4910c"
+   "md5": "b5d5113331d501f407b21aca06d8cd55"
   },
   {
    "slot": "hair",
    "name": "bob_grey",
    "zip": "parts/hair/bob_grey.zip",
    "bytes": 69198,
-   "md5": "67b281fa8bb0ec81d63d2355fe13d0a9"
+   "md5": "f85558a0592a0e395c5fc76a19aeb971"
   },
   {
    "slot": "hair",
    "name": "bob_red",
    "zip": "parts/hair/bob_red.zip",
    "bytes": 69692,
-   "md5": "5e98a682875db1488a51ba6e4458a8dc"
+   "md5": "c2f0ab9fa51d3540c027d1a2c161928c"
   },
   {
    "slot": "hair",
    "name": "braids_black",
    "zip": "parts/hair/braids_black.zip",
    "bytes": 70139,
-   "md5": "3e7f7d23d526d6837510870acfe1e518"
+   "md5": "54f5afbe4c04d391d37343d9e425cd98"
   },
   {
    "slot": "hair",
    "name": "braids_blonde",
    "zip": "parts/hair/braids_blonde.zip",
    "bytes": 72028,
-   "md5": "6cbf74a3255ac08cda40f0633f6844dc"
+   "md5": "f79301f3eb1c59c31738438dd6fcad59"
   },
   {
    "slot": "hair",
    "name": "braids_brown",
    "zip": "parts/hair/braids_brown.zip",
    "bytes": 71398,
-   "md5": "84c5678d1277a2fcdbbc67fb7541e7c4"
+   "md5": "66faf264546ddce4b1df87efbe651278"
   },
   {
    "slot": "hair",
    "name": "braids_grey",
    "zip": "parts/hair/braids_grey.zip",
    "bytes": 71353,
-   "md5": "dd41070c2197f04b1878c4416c69fbc5"
+   "md5": "ed0a956001d61561aa8439eb5a5f4557"
   },
   {
    "slot": "hair",
    "name": "braids_red",
    "zip": "parts/hair/braids_red.zip",
    "bytes": 71453,
-   "md5": "78653c0bed83f8842eca4f01b4793805"
+   "md5": "3906f08e666579bc39115db14bb5cb92"
   },
   {
    "slot": "hair",
    "name": "buzz_black",
    "zip": "parts/hair/buzz_black.zip",
    "bytes": 55504,
-   "md5": "188cb184fdb3c74f208cf748d33800dd"
+   "md5": "21d01ac488959d30ba5843e1f69121a8"
   },
   {
    "slot": "hair",
    "name": "buzz_blonde",
    "zip": "parts/hair/buzz_blonde.zip",
    "bytes": 57067,
-   "md5": "60fc13e73a23250ceed8c1f7bda43169"
+   "md5": "3f9efe0982b2a452aa7ff8140460e1d9"
   },
   {
    "slot": "hair",
    "name": "buzz_brown",
    "zip": "parts/hair/buzz_brown.zip",
    "bytes": 56912,
-   "md5": "afc090bb093a9cb50d7b93c2e51ed444"
+   "md5": "3e4361435dba0cf0fe28930f73b0d146"
   },
   {
    "slot": "hair",
    "name": "buzz_grey",
    "zip": "parts/hair/buzz_grey.zip",
    "bytes": 55699,
-   "md5": "fb54dd0d4b66d54dfacc1c1ba56aee1f"
+   "md5": "1f121a2d1771f13d79d664df2a1a2b9a"
   },
   {
    "slot": "hair",
    "name": "buzz_red",
    "zip": "parts/hair/buzz_red.zip",
    "bytes": 56696,
-   "md5": "f91264c3167cc8f33f39f4cff88db7bf"
+   "md5": "d1798973fc3e80df5782546087d95304"
   },
   {
    "slot": "hair",
    "name": "curly_black",
    "zip": "parts/hair/curly_black.zip",
    "bytes": 69532,
-   "md5": "b6d2e04fc9d4117170d2b3dea1468bf8"
+   "md5": "7d31d4675fb672d873c009d3d94902f2"
   },
   {
    "slot": "hair",
    "name": "curly_blonde",
    "zip": "parts/hair/curly_blonde.zip",
    "bytes": 70959,
-   "md5": "6f6120212b3924f42527e1b1dfcac7b1"
+   "md5": "6ec619ab8b7a1f7a820b1360c83d2e0c"
   },
   {
    "slot": "hair",
    "name": "curly_brown",
    "zip": "parts/hair/curly_brown.zip",
    "bytes": 71448,
-   "md5": "5369c6f5716d3c73e622d12ab6fb166d"
+   "md5": "01f1e17ad56ea1d9d21c3e79ce09437c"
   },
   {
    "slot": "hair",
    "name": "curly_grey",
    "zip": "parts/hair/curly_grey.zip",
    "bytes": 70363,
-   "md5": "3d28a10ae83adbd572fe283c53b62b12"
+   "md5": "8aa5873d4889b2b5f004a8b66c3b0666"
   },
   {
    "slot": "hair",
    "name": "curly_red",
    "zip": "parts/hair/curly_red.zip",
    "bytes": 71374,
-   "md5": "eece0b40b65762d17911332cacd02167"
+   "md5": "bcf070ac20347875b8f0c9cf5f849ddf"
   },
   {
    "slot": "hair",
    "name": "hime_black",
    "zip": "parts/hair/hime_black.zip",
    "bytes": 71764,
-   "md5": "df250b65c374e3f56fdee3d36f6176bc"
+   "md5": "e35dff46ccfa82f8a03470d8772fc057"
   },
   {
    "slot": "hair",
    "name": "hime_blonde",
    "zip": "parts/hair/hime_blonde.zip",
    "bytes": 74048,
-   "md5": "f3688a8db0cb1f5d949d7587d91267f9"
+   "md5": "a002d298145a6f463848db87122830ca"
   },
   {
    "slot": "hair",
    "name": "hime_brown",
    "zip": "parts/hair/hime_brown.zip",
    "bytes": 73539,
-   "md5": "13704e4cc4f61ced41581b10ae25d8bd"
+   "md5": "c9b9005ae2361d1f3100379cbfa57641"
   },
   {
    "slot": "hair",
    "name": "hime_grey",
    "zip": "parts/hair/hime_grey.zip",
    "bytes": 73087,
-   "md5": "1f67b05f3b90723a8f29a9bcafe1cbf1"
+   "md5": "9d5fa866e936130e05a01c9cc9b43e8b"
   },
   {
    "slot": "hair",
    "name": "hime_red",
    "zip": "parts/hair/hime_red.zip",
    "bytes": 73848,
-   "md5": "cb45a335c6f7e721929926ab65982dd8"
+   "md5": "13d278b3f94365f021beddb927186529"
   },
   {
    "slot": "hair",
    "name": "long_black",
    "zip": "parts/hair/long_black.zip",
    "bytes": 71087,
-   "md5": "1b1ed58960f5c9291f6994d6c491c2bb"
+   "md5": "441a68df81b4e19e1088d8fe56b9e049"
   },
   {
    "slot": "hair",
    "name": "long_blonde",
    "zip": "parts/hair/long_blonde.zip",
    "bytes": 71966,
-   "md5": "f432bdf14111bbc5f32485299da32006"
+   "md5": "9f3744b19b13635b03442671ac964fe3"
   },
   {
    "slot": "hair",
    "name": "long_brown",
    "zip": "parts/hair/long_brown.zip",
    "bytes": 72025,
-   "md5": "a089302d5e892a80b820ec48a653f4d6"
+   "md5": "393f2c952d27e37bcd30ae1b2d23c483"
   },
   {
    "slot": "hair",
    "name": "long_grey",
    "zip": "parts/hair/long_grey.zip",
    "bytes": 71197,
-   "md5": "993a94f8265ba39775918b8755c3de80"
+   "md5": "36d4d4f5af420798df3d4ff9976caca4"
   },
   {
    "slot": "hair",
    "name": "long_red",
    "zip": "parts/hair/long_red.zip",
    "bytes": 71621,
-   "md5": "e9fe9b947891b6a85f4ffc9653fb66a6"
+   "md5": "335d69de3c19f99e7b5ba85c7dd2f922"
   },
   {
    "slot": "hair",
    "name": "messy_black",
    "zip": "parts/hair/messy_black.zip",
    "bytes": 68711,
-   "md5": "1f8371fe7b5f7c33ef7555644d5dbc02"
+   "md5": "07cecf65f815a53f75f39ed048788623"
   },
   {
    "slot": "hair",
    "name": "messy_blonde",
    "zip": "parts/hair/messy_blonde.zip",
    "bytes": 71112,
-   "md5": "79a1fb5eb9e519b724adbd97193027f3"
+   "md5": "c9b09114b0499ab632be957b1db3e21a"
   },
   {
    "slot": "hair",
    "name": "messy_brown",
    "zip": "parts/hair/messy_brown.zip",
    "bytes": 70176,
-   "md5": "16f1f8076de9c1fe6afe74dc6ca564c2"
+   "md5": "82158565818dbf094723435d4eec826a"
   },
   {
    "slot": "hair",
    "name": "messy_grey",
    "zip": "parts/hair/messy_grey.zip",
    "bytes": 69959,
-   "md5": "797e67cf7d7c3a8f929019136fa0cb40"
+   "md5": "42214e70a7a757b51066ab780bb7364b"
   },
   {
    "slot": "hair",
    "name": "messy_red",
    "zip": "parts/hair/messy_red.zip",
    "bytes": 70861,
-   "md5": "2f09bfd41a5b8e5977002c9039a939c0"
+   "md5": "fa764fdc61abf15bc6fb125ce21013cd"
   },
   {
    "slot": "hair",
    "name": "odango_black",
    "zip": "parts/hair/odango_black.zip",
    "bytes": 63105,
-   "md5": "d144fd29b510682cc6c620d47f2fe86e"
+   "md5": "a48cc17968fc84d79a9ee41cdb4a77b7"
   },
   {
    "slot": "hair",
    "name": "odango_blonde",
    "zip": "parts/hair/odango_blonde.zip",
    "bytes": 64902,
-   "md5": "a074130e4a3911bf5bce17ce50fa386d"
+   "md5": "fb4c7a5ad76e491cf0f93ac9a0283729"
   },
   {
    "slot": "hair",
    "name": "odango_brown",
    "zip": "parts/hair/odango_brown.zip",
    "bytes": 64689,
-   "md5": "a9e5a5be750ac1ed188e5bf120c411ee"
+   "md5": "aedde01278d614d3a0948312b6d4f187"
   },
   {
    "slot": "hair",
    "name": "odango_grey",
    "zip": "parts/hair/odango_grey.zip",
    "bytes": 64058,
-   "md5": "adbc2e8b5c51e4dc29cabd881249dc1e"
+   "md5": "e9afbad63231f9abcd5eea94fc3a57f7"
   },
   {
    "slot": "hair",
    "name": "odango_red",
    "zip": "parts/hair/odango_red.zip",
    "bytes": 64062,
-   "md5": "9d2e4ecd5c35515df6d66a1d0e2a4a78"
+   "md5": "08c2467d3f22405b5687d553caafc482"
   },
   {
    "slot": "hair",
    "name": "ponytail_black",
    "zip": "parts/hair/ponytail_black.zip",
    "bytes": 66029,
-   "md5": "d090bee8fa27943b0a314d87d9e81b6e"
+   "md5": "cd260b0a8803d1c392d40424ef449cd2"
   },
   {
    "slot": "hair",
    "name": "ponytail_blonde",
    "zip": "parts/hair/ponytail_blonde.zip",
    "bytes": 67722,
-   "md5": "232a72fc458c9f4114e7006330237f42"
+   "md5": "8e12e441be6c6e159daf8c11f83cc44b"
   },
   {
    "slot": "hair",
    "name": "ponytail_brown",
    "zip": "parts/hair/ponytail_brown.zip",
    "bytes": 67709,
-   "md5": "4db5ac3978ca1553711318feef25cb86"
+   "md5": "ca55c0889c4ac6c450191537abb7d257"
   },
   {
    "slot": "hair",
    "name": "ponytail_grey",
    "zip": "parts/hair/ponytail_grey.zip",
    "bytes": 66669,
-   "md5": "45aaca2af2c279a81a036903b4e1decb"
+   "md5": "5575b15bc668b09dd4caa7cdf29aeda1"
   },
   {
    "slot": "hair",
    "name": "ponytail_red",
    "zip": "parts/hair/ponytail_red.zip",
    "bytes": 67729,
-   "md5": "9a041e9d7eff75d3978179f71a026aea"
+   "md5": "c8c83a4a5ec7d2fc8e97a484e2b96a3f"
   },
   {
    "slot": "hair",
    "name": "short_black",
    "zip": "parts/hair/short_black.zip",
    "bytes": 61702,
-   "md5": "4e77d184f1d3b02e1cd2e4bcd7875a9d"
+   "md5": "53773a71804915a6199f97488f267a0b"
   },
   {
    "slot": "hair",
    "name": "short_blonde",
    "zip": "parts/hair/short_blonde.zip",
    "bytes": 63629,
-   "md5": "14c20131e0e2d08e67f65307e3dddfa3"
+   "md5": "e20383d0b8a84e2328fded24b6177f52"
   },
   {
    "slot": "hair",
    "name": "short_grey",
    "zip": "parts/hair/short_grey.zip",
    "bytes": 62629,
-   "md5": "5a31d6327c223fc5f43757a5679b46ef"
+   "md5": "bd52b254191687aaa9bc7646f1c3b526"
   },
   {
    "slot": "hair",
    "name": "short_red",
    "zip": "parts/hair/short_red.zip",
    "bytes": 62798,
-   "md5": "414af03e1ce9813cb89d3fea2c6cf6fa"
+   "md5": "1c45add04c09432ecda3156e804a48e5"
   },
   {
    "slot": "hair",
    "name": "spiky_black",
    "zip": "parts/hair/spiky_black.zip",
    "bytes": 73100,
-   "md5": "ee9bc391136f95fc740caa00fc875f30"
+   "md5": "757df55eba46ccb4b18c24fd5f4d7002"
   },
   {
    "slot": "hair",
    "name": "spiky_blonde",
    "zip": "parts/hair/spiky_blonde.zip",
    "bytes": 76076,
-   "md5": "55014f5740ded589727919c9136de141"
+   "md5": "458377f70e0461b2f9473cc754a280f7"
   },
   {
    "slot": "hair",
    "name": "spiky_brown",
    "zip": "parts/hair/spiky_brown.zip",
    "bytes": 74926,
-   "md5": "cd796d275b13444acb16d8b0292dcb3c"
+   "md5": "470d040ff125391bed1c98aeca79295b"
   },
   {
    "slot": "hair",
    "name": "spiky_grey",
    "zip": "parts/hair/spiky_grey.zip",
    "bytes": 74727,
-   "md5": "45921234bab750829c425315092f81e8"
+   "md5": "71c4ac344492eddb2f45f6f4544dd896"
   },
   {
    "slot": "hair",
    "name": "spiky_red",
    "zip": "parts/hair/spiky_red.zip",
    "bytes": 75600,
-   "md5": "9991da1714f2c646a68bcbab70c6be1b"
+   "md5": "c0f43b05080f42c230625125288b3718"
   },
   {
    "slot": "hair",
    "name": "twintails_black",
    "zip": "parts/hair/twintails_black.zip",
    "bytes": 73938,
-   "md5": "ce60a3b595ad18fbdaa7d2d0d66e6672"
+   "md5": "6780b006397d65002c3d74f3eaaf4e15"
   },
   {
    "slot": "hair",
    "name": "twintails_blonde",
    "zip": "parts/hair/twintails_blonde.zip",
    "bytes": 76706,
-   "md5": "98389a05775ff9a8ae05caa46d17c031"
+   "md5": "58baba97b21536a652ee4124fdc6fde9"
   },
   {
    "slot": "hair",
    "name": "twintails_brown",
    "zip": "parts/hair/twintails_brown.zip",
    "bytes": 75305,
-   "md5": "8d7cf60ed8b4c90e4e7bfc328d7b2c26"
+   "md5": "892873396f0cf8062963a29a4d148509"
   },
   {
    "slot": "hair",
    "name": "twintails_grey",
    "zip": "parts/hair/twintails_grey.zip",
    "bytes": 75867,
-   "md5": "e4fb81902b61a8d6378e6431b5ae182d"
+   "md5": "1de902a958bdcd7d00215d265d0266ae"
   },
   {
    "slot": "hair",
    "name": "twintails_red",
    "zip": "parts/hair/twintails_red.zip",
    "bytes": 75271,
-   "md5": "770443b880598b71594568157e52124f"
+   "md5": "6113e63e689a15eb4aa947dfa3fa07e2"
   },
   {
    "slot": "hand",
    "name": "axe",
    "zip": "parts/hand/axe.zip",
    "bytes": 62977,
-   "md5": "858d5e07a8ca4afa42d91093b6730641"
+   "md5": "1a59968abaa32904d9adfe688692884e"
   },
   {
    "slot": "hand",
    "name": "bow",
    "zip": "parts/hand/bow.zip",
    "bytes": 56400,
-   "md5": "c909cc528a297ce79449931e6006a26f"
+   "md5": "50aba33e30576d24240491889d999304"
   },
   {
    "slot": "hand",
    "name": "dagger",
    "zip": "parts/hand/dagger.zip",
    "bytes": 54123,
-   "md5": "efe2e90390366915a75d83ddbd95fc4d"
+   "md5": "ffb44715059aff165c29125c56ab133e"
   },
   {
    "slot": "hand",
    "name": "shield",
    "zip": "parts/hand/shield.zip",
    "bytes": 51456,
-   "md5": "7f61651a54b33585dbc544123e04373b"
+   "md5": "1070fd3f5a314f23804cfbd3f4ee9406"
   },
   {
    "slot": "hand",
    "name": "staff",
    "zip": "parts/hand/staff.zip",
    "bytes": 61998,
-   "md5": "294a22b32ab5d68d988ac2ca62567130"
+   "md5": "1b821ad522db086ae2a9976f6a43819d"
   },
   {
    "slot": "hand",
    "name": "sword",
    "zip": "parts/hand/sword.zip",
    "bytes": 64981,
-   "md5": "ad857180781c452bb6a2bd5031b0d55c"
+   "md5": "3635daa243007ff1433a1b3ae964414b"
   },
   {
    "slot": "hat",
    "name": "crown",
    "zip": "parts/hat/crown.zip",
    "bytes": 45951,
-   "md5": "40411075fb3c53c7131b2b9f91223308"
+   "md5": "ed0cd146fbc62af082525dac42c2d93f"
   },
   {
    "slot": "hat",
    "name": "feather_cap",
    "zip": "parts/hat/feather_cap.zip",
    "bytes": 52589,
-   "md5": "f5fd7e796187c2c9ffc40642ab4f05db"
+   "md5": "c481b21d8dbbfb77c226914aea96a654"
   },
   {
    "slot": "legs",
    "name": "dress_red",
    "zip": "parts/legs/dress_red.zip",
    "bytes": 49719,
-   "md5": "69a381fd9e141ba12b97e18a83da8e12"
+   "md5": "e6bf790fde6c31a8b5c726d15a2c47c1"
   },
   {
    "slot": "legs",
    "name": "hose_parti",
    "zip": "parts/legs/hose_parti.zip",
    "bytes": 42050,
-   "md5": "6b5b55086143e177f192f3c2252dc011"
+   "md5": "2288f4484eb3f7e73c772d43650e794c"
   },
   {
    "slot": "legs",
    "name": "kilt_brown",
    "zip": "parts/legs/kilt_brown.zip",
    "bytes": 55732,
-   "md5": "3ef9e982d37d8cebb6bc91c3f3d89742"
+   "md5": "8dbe0c856d65a8c9e60d57406bdf5169"
   },
   {
    "slot": "legs",
    "name": "overalls_denim",
    "zip": "parts/legs/overalls_denim.zip",
    "bytes": 40621,
-   "md5": "33778730d4efaa45828b61a99de9cdfe"
+   "md5": "1ebfd71364fb89082a970cda58dfd510"
   },
   {
    "slot": "legs",
    "name": "plate_greaves_bronze",
    "zip": "parts/legs/plate_greaves_bronze.zip",
    "bytes": 42115,
-   "md5": "086759d9f11c63c4175e17b1ff0fa8cd"
+   "md5": "701e829ebc4b6f8fb0bba99084a08207"
   },
   {
    "slot": "legs",
    "name": "plate_greaves_iron",
    "zip": "parts/legs/plate_greaves_iron.zip",
    "bytes": 41601,
-   "md5": "c574848e96f30999ae6f4494a29be4da"
+   "md5": "e8b71048caad284cd5fc5eda93b7ac7f"
   },
   {
    "slot": "legs",
    "name": "robe_mage_blue",
    "zip": "parts/legs/robe_mage_blue.zip",
    "bytes": 43249,
-   "md5": "2cadd88a2f2a27dc48d7b938b2263f87"
+   "md5": "1b08c268b3d5ee126a98b6cf1971ef37"
   },
   {
    "slot": "legs",
    "name": "robe_mage_purple",
    "zip": "parts/legs/robe_mage_purple.zip",
    "bytes": 43062,
-   "md5": "12b188cdcce5711bd47988185c169a1c"
+   "md5": "9ada60451ef305f9a723c063a9686786"
   },
   {
    "slot": "legs",
    "name": "robe_priest_cream",
    "zip": "parts/legs/robe_priest_cream.zip",
    "bytes": 44231,
-   "md5": "171f83189da372574c440348142fea69"
+   "md5": "a7a18e4f99a1a1e63946b65880e903f0"
   },
   {
    "slot": "legs",
    "name": "robe_priest_white",
    "zip": "parts/legs/robe_priest_white.zip",
    "bytes": 43982,
-   "md5": "3b37f5a99c85a38e5a1d0e0bc06cb3b9"
+   "md5": "8347daa3571f5c582a793ddee20cbcf1"
   },
   {
    "slot": "legs",
    "name": "shorts_brown",
    "zip": "parts/legs/shorts_brown.zip",
    "bytes": 40496,
-   "md5": "f774c3a89bd2ac3c7a1b9a678ed18a82"
+   "md5": "a74b55a85893b896b0e52fd45d3d02ea"
   },
   {
    "slot": "legs",
    "name": "shorts_grey",
    "zip": "parts/legs/shorts_grey.zip",
    "bytes": 39654,
-   "md5": "417bcbefd033486408284d028825f6f4"
+   "md5": "6838782dec08241ab6735a3f87210243"
   },
   {
    "slot": "legs",
    "name": "shorts_navy",
    "zip": "parts/legs/shorts_navy.zip",
    "bytes": 40242,
-   "md5": "9c82917b9eecdf161718075d91aa57e3"
+   "md5": "390667e1a6e5c24171022b97c8069bd8"
   },
   {
    "slot": "legs",
    "name": "skirt_brown",
    "zip": "parts/legs/skirt_brown.zip",
    "bytes": 40424,
-   "md5": "421b0ce1445e32fe0a3880a0a8a78063"
+   "md5": "b64b4eda7e0045d8f11a535c91e56645"
   },
   {
    "slot": "legs",
    "name": "skirt_grey",
    "zip": "parts/legs/skirt_grey.zip",
    "bytes": 39932,
-   "md5": "e15670d864814efa7aaea813c18b0145"
+   "md5": "b7c57b7c370314d318c73a17ccbb4906"
   },
   {
    "slot": "legs",
    "name": "skirt_navy",
    "zip": "parts/legs/skirt_navy.zip",
    "bytes": 40092,
-   "md5": "2a4993df727129921f6f5738e1bb0ee3"
+   "md5": "1f9dda2eecf2012ed11a07d347d21313"
   },
   {
    "slot": "legs",
    "name": "tabard_grey",
    "zip": "parts/legs/tabard_grey.zip",
    "bytes": 42490,
-   "md5": "d3df1f97264d8fa113296e216a2cd7a5"
+   "md5": "e6225447c9370409676e9d12525759d8"
   },
   {
    "slot": "legs",
    "name": "trousers_brown",
    "zip": "parts/legs/trousers_brown.zip",
    "bytes": 40972,
-   "md5": "10162f79a5d461e473746c8363e1d994"
+   "md5": "f87f7accae706cea5beaabc3f627adbe"
   },
   {
    "slot": "legs",
    "name": "trousers_grey",
    "zip": "parts/legs/trousers_grey.zip",
    "bytes": 40137,
-   "md5": "51c10991499aea6ebae16251e39d3fb5"
+   "md5": "1aedb5e65523ec717ed88dcb16aa2704"
   },
   {
    "slot": "legs",
    "name": "trousers_navy",
    "zip": "parts/legs/trousers_navy.zip",
    "bytes": 40719,
-   "md5": "6cda0f680fd0e79bfcdd56a9cee4a123"
+   "md5": "23c337110d83fd7d23a2965c3cae0504"
   },
   {
    "slot": "legs",
    "name": "tunic_green",
    "zip": "parts/legs/tunic_green.zip",
    "bytes": 40153,
-   "md5": "3a917f660e6149a34a8ab6400c6ca208"
+   "md5": "2827d2db9ccaafbc769557176b1a5217"
   },
   {
    "slot": "legs",
    "name": "tunic_oat",
    "zip": "parts/legs/tunic_oat.zip",
    "bytes": 39528,
-   "md5": "0c375919ef46bb50b488fd94b87e9f04"
+   "md5": "8cf927eaff0f5aad0396db9d1ef1a4ce"
   },
   {
    "slot": "legs",
    "name": "tunic_red",
    "zip": "parts/legs/tunic_red.zip",
    "bytes": 39802,
-   "md5": "263e4ca8b5cf1a7ccdcf9454a1696663"
+   "md5": "e062053f18141eb9e7b208aced1729f2"
   },
   {
    "slot": "torso",
    "name": "belt",
    "zip": "parts/torso/belt.zip",
    "bytes": 36679,
-   "md5": "21902b8858c5a09374915d2197c767cb"
+   "md5": "51e875949dacc5579cdbac0a2a91a743"
   },
   {
    "slot": "torso",
    "name": "doublet_oat",
    "zip": "parts/torso/doublet_oat.zip",
    "bytes": 53495,
-   "md5": "a04a89a57365540c353cf11f03e42f96"
+   "md5": "905fa8952dabe04db3fb4e372fab648e"
   },
   {
    "slot": "torso",
    "name": "dress_red",
    "zip": "parts/torso/dress_red.zip",
    "bytes": 51843,
-   "md5": "29e9134ddb0c804acd822567a9be3e13"
+   "md5": "1a672d146a36e8d465314c2a23875d3d"
   },
   {
    "slot": "torso",
    "name": "hose_parti",
    "zip": "parts/torso/hose_parti.zip",
    "bytes": 41451,
-   "md5": "7292322af7244aad4ecaf65f4c913439"
+   "md5": "98de72cf6356fb64adb0535fbbe7f454"
   },
   {
    "slot": "torso",
    "name": "jacket_brown",
    "zip": "parts/torso/jacket_brown.zip",
    "bytes": 51176,
-   "md5": "c0d86e8a015d00564d6e93c441d0018d"
+   "md5": "3aff4a314bcf1970e61a8dfe007a6ecc"
   },
   {
    "slot": "torso",
    "name": "jerkin_green",
    "zip": "parts/torso/jerkin_green.zip",
    "bytes": 50087,
-   "md5": "49eb91e0b61b2f0327d75c3d00b78802"
+   "md5": "c15be169efc3641886ad609125808017"
   },
   {
    "slot": "torso",
    "name": "kilt_brown",
    "zip": "parts/torso/kilt_brown.zip",
    "bytes": 46303,
-   "md5": "48152d814ccc58b347d1f138bd5ed827"
+   "md5": "3894916c4a74370bbd5a9eab241dc930"
   },
   {
    "slot": "torso",
    "name": "leather_brown",
    "zip": "parts/torso/leather_brown.zip",
    "bytes": 58276,
-   "md5": "f4160eb9d57dc321f54f7107169aa10e"
+   "md5": "4c0780451743a4e5c47440726b7b4616"
   },
   {
    "slot": "torso",
    "name": "leather_dark",
    "zip": "parts/torso/leather_dark.zip",
    "bytes": 56524,
-   "md5": "51a4d64d7f8abf763d46d162aeeadc5f"
+   "md5": "31a2e1a6295de482d14a94a26dcc0f30"
   },
   {
    "slot": "torso",
    "name": "overalls_denim",
    "zip": "parts/torso/overalls_denim.zip",
    "bytes": 48934,
-   "md5": "01771b017eaa8d1d89d726d6f193fb5e"
+   "md5": "a985cfe3141956d2a92fcba332ec56be"
   },
   {
    "slot": "torso",
    "name": "pauldrons",
    "zip": "parts/torso/pauldrons.zip",
    "bytes": 44151,
-   "md5": "d64872b623ae554430b7da1c679cca16"
+   "md5": "0c811ff6a2455753ad44835dac66e9bc"
   },
   {
    "slot": "torso",
    "name": "plate_cuirass_bronze",
    "zip": "parts/torso/plate_cuirass_bronze.zip",
    "bytes": 59334,
-   "md5": "6ebdb034bd20036e9ddfb817294e6784"
+   "md5": "7e04e55243b4a228010e1515541da446"
   },
   {
    "slot": "torso",
    "name": "plate_cuirass_iron",
    "zip": "parts/torso/plate_cuirass_iron.zip",
    "bytes": 57415,
-   "md5": "7da2f9a9fae683bda0549dc1027e43b1"
+   "md5": "8d94e0b2524410c32a2880c130939002"
   },
   {
    "slot": "torso",
    "name": "robe_mage_blue",
    "zip": "parts/torso/robe_mage_blue.zip",
    "bytes": 53915,
-   "md5": "9b07c04e24843b399cafdde4df87b296"
+   "md5": "7989f6b4a83e3504f08ef644e332d30e"
   },
   {
    "slot": "torso",
    "name": "robe_mage_purple",
    "zip": "parts/torso/robe_mage_purple.zip",
    "bytes": 54158,
-   "md5": "26ee281c5e4ed7489c3b0dc11eb5d0d1"
+   "md5": "6e2b76c7c4ab7bc3a5d1b9d62ccddfa2"
   },
   {
    "slot": "torso",
    "name": "robe_priest_cream",
    "zip": "parts/torso/robe_priest_cream.zip",
    "bytes": 55757,
-   "md5": "361f5c1c12d80df038dfffc4e7fe0316"
+   "md5": "ad3c87c5bb0a236405e329673e4df5ee"
   },
   {
    "slot": "torso",
    "name": "robe_priest_white",
    "zip": "parts/torso/robe_priest_white.zip",
    "bytes": 55817,
-   "md5": "aad03d8a624f80560b1e0c2039630e83"
+   "md5": "1f9a6b9402d33c4e3eb4a8dfe3fb67f8"
   },
   {
    "slot": "torso",
    "name": "scarf",
    "zip": "parts/torso/scarf.zip",
    "bytes": 42405,
-   "md5": "c41fcce134ce3d1811db4a598956d138"
+   "md5": "54ac130ae17559979fe3b9ba5861e04a"
   },
   {
    "slot": "torso",
    "name": "shirt_green",
    "zip": "parts/torso/shirt_green.zip",
    "bytes": 52228,
-   "md5": "9bb20225513324c768a3d619288c3e72"
+   "md5": "001eb8546fa6dc0e01f388fba4874e87"
   },
   {
    "slot": "torso",
    "name": "shirt_oat",
    "zip": "parts/torso/shirt_oat.zip",
    "bytes": 51532,
-   "md5": "46afadf41a2347a3e0d7489add65782b"
+   "md5": "26e5c6f7256925837bf6e16390ab7e0c"
   },
   {
    "slot": "torso",
    "name": "shirt_red",
    "zip": "parts/torso/shirt_red.zip",
    "bytes": 52013,
-   "md5": "1e01dd0fb192ee44a3a833df422f0164"
+   "md5": "7afb6917f9a147926ffa62602661e28d"
   },
   {
    "slot": "torso",
    "name": "shorts_brown",
    "zip": "parts/torso/shorts_brown.zip",
    "bytes": 37910,
-   "md5": "a9c238142236d26b5932a11c9a4e13cc"
+   "md5": "a29dc1711e467f1d1594698d0fec9025"
   },
   {
    "slot": "torso",
    "name": "shorts_grey",
    "zip": "parts/torso/shorts_grey.zip",
    "bytes": 37774,
-   "md5": "e977689892151e74d68e606fbe28b28e"
+   "md5": "6a7556c41925d628b34c14881d445914"
   },
   {
    "slot": "torso",
    "name": "shorts_navy",
    "zip": "parts/torso/shorts_navy.zip",
    "bytes": 37322,
-   "md5": "9ccf3393086d60f5f32ee0c3db74c080"
+   "md5": "3f5852edaba820ffbfce42627b0cce1e"
   },
   {
    "slot": "torso",
    "name": "skirt_brown",
    "zip": "parts/torso/skirt_brown.zip",
    "bytes": 40708,
-   "md5": "cb6cececdf0c05b63406875e25d4e334"
+   "md5": "1868aebc8285fe6e2803bef78a66d1ab"
   },
   {
    "slot": "torso",
    "name": "skirt_grey",
    "zip": "parts/torso/skirt_grey.zip",
    "bytes": 40185,
-   "md5": "c8560c75782d6a1b29aef4679af1be6f"
+   "md5": "31de61bd4ee695b621e82aac26cdf373"
   },
   {
    "slot": "torso",
    "name": "skirt_navy",
    "zip": "parts/torso/skirt_navy.zip",
    "bytes": 40329,
-   "md5": "71ace0f27c3f4bd2f934692623edb570"
+   "md5": "9cbc448fc011ded4aa6ba2f1b408bf8f"
   },
   {
    "slot": "torso",
    "name": "tabard_grey",
    "zip": "parts/torso/tabard_grey.zip",
    "bytes": 44654,
-   "md5": "a7434ad50c97a22b0b3c73797fa44455"
+   "md5": "a989af19186efffc3f994c7dd97d364c"
   },
   {
    "slot": "torso",
    "name": "trousers_brown",
    "zip": "parts/torso/trousers_brown.zip",
    "bytes": 38391,
-   "md5": "b1ddcf762203599e02310ff091155ad6"
+   "md5": "6b157fedd8e669d19993a7835eda6b33"
   },
   {
    "slot": "torso",
    "name": "trousers_grey",
    "zip": "parts/torso/trousers_grey.zip",
    "bytes": 38256,
-   "md5": "5f270bf0af32cf2ceaaaecbc569b7bcc"
+   "md5": "907dc9be6f369eca570eccdc7bf9aed5"
   },
   {
    "slot": "torso",
    "name": "trousers_navy",
    "zip": "parts/torso/trousers_navy.zip",
    "bytes": 37806,
-   "md5": "dec1cc801383c954e8ebf08769c46ee0"
+   "md5": "a5c45c55d8abe2a039705460c37f5b53"
   },
   {
    "slot": "torso",
    "name": "tunic_green",
    "zip": "parts/torso/tunic_green.zip",
    "bytes": 52236,
-   "md5": "d07f9d9167014c54d078cc08a3eb6d2d"
+   "md5": "bbb1bfb8c14e4e62ca7be95f9383e06f"
   },
   {
    "slot": "torso",
    "name": "tunic_oat",
    "zip": "parts/torso/tunic_oat.zip",
    "bytes": 51534,
-   "md5": "c7d02098318df40cb02749ad61e34a70"
+   "md5": "ad69dba3261edb3b64153ff69e41b107"
   },
   {
    "slot": "torso",
    "name": "tunic_red",
    "zip": "parts/torso/tunic_red.zip",
    "bytes": 52019,
-   "md5": "739a15d6d18b778605aa2289c3b7e6af"
+   "md5": "8876d47059787b82d82f788530995e83"
   },
   {
    "slot": "torso",
    "name": "vest_green",
    "zip": "parts/torso/vest_green.zip",
    "bytes": 51444,
-   "md5": "448c8d607c63040cbe5b053e8bcc7440"
+   "md5": "02af0ed80f7e9dd5debd284d93e4cf48"
   },
   {
    "slot": "torso",
    "name": "vest_oat",
    "zip": "parts/torso/vest_oat.zip",
    "bytes": 50476,
-   "md5": "e297b48f5217f5e6117ae2bee78c7bc4"
+   "md5": "31535ee12193d4c379e3cd6a92ebe546"
   },
   {
    "slot": "torso",
    "name": "vest_red",
    "zip": "parts/torso/vest_red.zip",
    "bytes": 51335,
-   "md5": "d5144e1e335cdfe9728e2f95fd6fb79c"
+   "md5": "43f294dd4ad4c311b277d1f22e5b3aff"
   }
  ]
 }
